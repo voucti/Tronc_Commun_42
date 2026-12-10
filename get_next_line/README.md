@@ -19,7 +19,7 @@ After that il will search for the absence of a '\n' (the end of a line) in the s
 
 # Instructions
 
-Testing or using the function requires a main that will open a text file, call the function for each lines it contains and free the returned pointers evry time.
+Testing or using the function requires a main or a function in a project that will open a text file, call the function for each lines it contains and free the returned pointers every time.
 
 To use the program you will need to compile :
 *cc -Wall -Wextra -Werror get_next_line.c get_next_line.h main.c get_next_line_utils.c*
@@ -31,4 +31,4 @@ Then run it:
 # Resources
 
 -Manuals : understand the functions open() / close() and read().
--AI : Search for possible error case.
+-AI : Search for possible error case to fix.
