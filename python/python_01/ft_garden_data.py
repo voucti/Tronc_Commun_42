@@ -7,17 +7,14 @@ if __name__ == "__main__":
             self.height = height
             self.age = age
 
-    def show(temp):
-        print(temp.name, ":", temp.height, "cm,",
-              temp.age, "days old")
+    def show():
+        print("=== Garden Plant Registry ===")
+        for i in range(len(plants)):
+            temp = Plant(plants[i], heights[i], ages[i])
+            print(temp.name, ": ", temp.height, "cm, ",
+                  temp.age, " days old")
 
     plants = ["Rose", "Sunflower", "Cactus"]
     heights = [25, 80, 15]
     ages = [30, 45, 120]
-    i = 0
-
-    print("=== Garden Plant Registry ===")
-    while i < len(plants):
-        temp = Plant(plants[i], heights[i], ages[i])
-        show(temp)
-        i += 1
+    show()
