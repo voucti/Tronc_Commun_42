@@ -1,0 +1,5 @@
+daptive et pas adaptative
+leak sur checker / gnl
+affichage bench qui match les screen (class, disorder en %, 
+skip si disorder 0
+erreurs doivent display "Error"
