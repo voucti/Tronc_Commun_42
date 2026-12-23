@@ -13,10 +13,11 @@ class Plant:
             self.height *= 1.05
         elif self.name == "Cactus":
             self.height = (self.height + 1.22) * 0.95
+        else:
+            self.height += 1
 
     def age(self):
         self.day += 1
-        self.grow()
 
 
 if __name__ == "__main__":
@@ -33,6 +34,7 @@ if __name__ == "__main__":
     print(temp.name + ":", round(temp.height, 1), "cm,", temp.day, "days old")
     while i <= 7:
         temp.age()
+        temp.grow()
         print("=== Day", i, "===")
         print(temp.name, ":", round(temp.height, 1), "cm,",
               temp.day, "days old")
